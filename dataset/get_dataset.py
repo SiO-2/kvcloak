@@ -1,6 +1,7 @@
 import pandas as pd
 import json
 import csv
+import argparse
 import ast
 from pathlib import Path
 import random
@@ -15,6 +16,8 @@ BASE_DIR = Path.home()
 OUTPUT_DIR = BASE_DIR / "kvcache" / "dataset"
 # Max samples required per dataset
 MAX_SAMPLES = 1000
+# Default sampling seed: the same input files and seed always give the same sample
+DEFAULT_SEED = 42
 
 # Dataset processing definitions
 DATASETS_CONFIG = [
@@ -66,7 +69,7 @@ def save_jsonl(data, filepath: Path):
 
 
 # --- Processor 1: gsm8k (Parquet) ---
-def process_gsm8k(config):
+def process_gsm8k(config, seed=DEFAULT_SEED):
     """Processing gsm8k dataset"""
     print(f"\nProcessing {config['name']}...")
     try:
@@ -76,7 +79,7 @@ def process_gsm8k(config):
         filtered_df = df[condition]
 
         sample_size = min(len(filtered_df), MAX_SAMPLES)
-        sampled_df = filtered_df.sample(n=sample_size)
+        sampled_df = filtered_df.sample(n=sample_size, random_state=seed)
         data = sampled_df.to_dict("records")
 
         if len(data) < MAX_SAMPLES:
@@ -93,7 +96,7 @@ def process_gsm8k(config):
 
 
 # --- Processor 2: alpaca (Parquet) ---
-def process_alpaca(config):
+def process_alpaca(config, seed=DEFAULT_SEED):
     """Processing alpaca dataset"""
     print(f"\nProcessing {config['name']}...")
     try:
@@ -108,7 +111,7 @@ def process_alpaca(config):
         filtered_df = df[condition]
 
         sample_size = min(len(filtered_df), MAX_SAMPLES)
-        sampled_df = filtered_df.sample(n=sample_size)
+        sampled_df = filtered_df.sample(n=sample_size, random_state=seed)
         data = sampled_df.to_dict("records")
 
         if len(data) < MAX_SAMPLES:
@@ -125,7 +128,7 @@ def process_alpaca(config):
 
 
 # --- Processor 3: lmsys-chat-1m (CSV) ---
-def process_lmsys(config):
+def process_lmsys(config, seed=DEFAULT_SEED):
     """Processing lmsys-chat-1m dataset (reading CSV row by row)"""
     print(f"\nProcessing {config['name']}...")
     filtered_data = []
@@ -183,7 +186,7 @@ def process_lmsys(config):
                 except (SyntaxError, ValueError, TypeError):
                     continue
 
-        # --- NEW: Random Sampling Logic ---
+        # --- Random Sampling Logic ---
         if len(filtered_data) < MAX_SAMPLES:
             print(
                 f"Warning: Found only {len(filtered_data)} items matching criteria (required {MAX_SAMPLES})"
@@ -192,10 +195,11 @@ def process_lmsys(config):
         else:
             # Randomly sample MAX_SAMPLES if we have more
             print(
-                f"Found {len(filtered_data)} matching items. Sampling {MAX_SAMPLES}..."
+                f"Found {len(filtered_data)} matching items. Sampling {MAX_SAMPLES} with seed {seed}..."
             )
-            # random.seed(42)  # --- REMOVED: No fixed seed for reproducibility ---
-            sampled_data = random.sample(filtered_data, MAX_SAMPLES)
+            # A dedicated generator keeps the sample independent of any other
+            # use of the global `random` module.
+            sampled_data = random.Random(seed).sample(filtered_data, MAX_SAMPLES)
 
         # --- MODIFIED: Save the sampled_data ---
         save_jsonl(sampled_data, config["output_file"])
@@ -206,9 +210,28 @@ def process_lmsys(config):
         print(f"Error processing {config['name']}: {e}")
 
 
-def main():
+def parse_args():
+    parser = argparse.ArgumentParser(
+        description="Sample the evaluation datasets from the local source files."
+    )
+    parser.add_argument(
+        "--seed",
+        type=int,
+        default=DEFAULT_SEED,
+        help="Sampling seed applied to every dataset (default: %(default)s).",
+    )
+    args = parser.parse_args()
+    # DataFrame.sample(random_state=...) rejects anything outside this range,
+    # while random.Random() would accept it; validate once up front instead.
+    if not 0 <= args.seed < 2**32:
+        parser.error("--seed must be an integer in [0, 2**32)")
+    return args
+
+
+def main(seed=DEFAULT_SEED):
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    print(f"Output directory: {OUTPUT_DIR}\n")
+    print(f"Output directory: {OUTPUT_DIR}")
+    print(f"Sampling seed: {seed}\n")
 
     processors = {
         "process_gsm8k": process_gsm8k,
@@ -219,7 +242,7 @@ def main():
     for config in DATASETS_CONFIG:
         processor_func = processors.get(config["processor"])
         if processor_func:
-            processor_func(config)
+            processor_func(config, seed=seed)
         else:
             print(f"Warning: Processor named {config['processor']} not found")
 
@@ -227,4 +250,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    args = parse_args()
+    main(seed=args.seed)
