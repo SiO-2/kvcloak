@@ -1,0 +1,898 @@
+[
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 0,
+        "target_mean": [
+            4840.95751953125,
+            1618.20654296875
+        ],
+        "target_std": [
+            1410.044921875,
+            452.1777648925781
+        ],
+        "target_max": [
+            11544.9443359375,
+            3548.607421875
+        ],
+        "others_mean": [
+            4840.6884765625,
+            1618.2197265625
+        ],
+        "others_std": [
+            1403.9163818359375,
+            450.20697021484375
+        ],
+        "others_min": [
+            3058.31298828125,
+            956.9074096679688
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 1,
+        "target_mean": [
+            4853.50146484375,
+            1589.27783203125
+        ],
+        "target_std": [
+            1591.531005859375,
+            555.4818725585938
+        ],
+        "target_max": [
+            12785.4931640625,
+            4208.67919921875
+        ],
+        "others_mean": [
+            4853.38623046875,
+            1589.3026123046875
+        ],
+        "others_std": [
+            1584.5430908203125,
+            553.0859375
+        ],
+        "others_min": [
+            2864.540771484375,
+            815.0311279296875
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 2,
+        "target_mean": [
+            4850.42041015625,
+            1637.1663818359375
+        ],
+        "target_std": [
+            1728.229736328125,
+            494.711669921875
+        ],
+        "target_max": [
+            11587.8623046875,
+            4303.669921875
+        ],
+        "others_mean": [
+            4850.45166015625,
+            1637.1761474609375
+        ],
+        "others_std": [
+            1720.7864990234375,
+            492.5124816894531
+        ],
+        "others_min": [
+            2950.846435546875,
+            1098.7779541015625
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 3,
+        "target_mean": [
+            4847.3779296875,
+            1631.7318115234375
+        ],
+        "target_std": [
+            1789.831298828125,
+            458.6965026855469
+        ],
+        "target_max": [
+            12740.1376953125,
+            4077.25634765625
+        ],
+        "others_mean": [
+            4847.1865234375,
+            1631.686767578125
+        ],
+        "others_std": [
+            1782.1419677734375,
+            456.70635986328125
+        ],
+        "others_min": [
+            1754.08642578125,
+            1130.738525390625
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 4,
+        "target_mean": [
+            4931.1025390625,
+            1634.096435546875
+        ],
+        "target_std": [
+            1510.4600830078125,
+            431.1218566894531
+        ],
+        "target_max": [
+            13798.3896484375,
+            3830.666259765625
+        ],
+        "others_mean": [
+            4931.28759765625,
+            1634.1385498046875
+        ],
+        "others_std": [
+            1503.9769287109375,
+            429.2305908203125
+        ],
+        "others_min": [
+            3319.223388671875,
+            1180.745361328125
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 5,
+        "target_mean": [
+            4881.9970703125,
+            1634.30078125
+        ],
+        "target_std": [
+            1629.166748046875,
+            482.2406005859375
+        ],
+        "target_max": [
+            12198.2705078125,
+            4055.87548828125
+        ],
+        "others_mean": [
+            4881.94189453125,
+            1634.1951904296875
+        ],
+        "others_std": [
+            1621.93310546875,
+            480.1673583984375
+        ],
+        "others_min": [
+            2704.873291015625,
+            750.4307861328125
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 6,
+        "target_mean": [
+            4891.05908203125,
+            1625.7822265625
+        ],
+        "target_std": [
+            1540.4801025390625,
+            468.5409240722656
+        ],
+        "target_max": [
+            11899.89453125,
+            3986.312744140625
+        ],
+        "others_mean": [
+            4890.9375,
+            1625.7467041015625
+        ],
+        "others_std": [
+            1533.8258056640625,
+            466.50836181640625
+        ],
+        "others_min": [
+            3143.93798828125,
+            1175.689697265625
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 7,
+        "target_mean": [
+            4913.80126953125,
+            1638.7919921875
+        ],
+        "target_std": [
+            1309.7122802734375,
+            437.6955871582031
+        ],
+        "target_max": [
+            12780.869140625,
+            4272.8544921875
+        ],
+        "others_mean": [
+            4913.7900390625,
+            1638.777587890625
+        ],
+        "others_std": [
+            1304.1265869140625,
+            435.8216247558594
+        ],
+        "others_min": [
+            3551.479248046875,
+            1021.4157104492188
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 8,
+        "target_mean": [
+            4777.677734375,
+            1618.4249267578125
+        ],
+        "target_std": [
+            1782.9642333984375,
+            438.4319152832031
+        ],
+        "target_max": [
+            11975.5595703125,
+            3666.114013671875
+        ],
+        "others_mean": [
+            4777.880859375,
+            1618.457763671875
+        ],
+        "others_std": [
+            1775.283447265625,
+            436.5810546875
+        ],
+        "others_min": [
+            2373.304931640625,
+            852.0167236328125
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 9,
+        "target_mean": [
+            4906.0390625,
+            1600.181640625
+        ],
+        "target_std": [
+            1493.34619140625,
+            521.0411987304688
+        ],
+        "target_max": [
+            13321.6767578125,
+            4116.6181640625
+        ],
+        "others_mean": [
+            4906.060546875,
+            1600.1708984375
+        ],
+        "others_std": [
+            1486.988037109375,
+            518.798828125
+        ],
+        "others_min": [
+            3209.987548828125,
+            706.1101684570312
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 10,
+        "target_mean": [
+            4807.69384765625,
+            1620.0821533203125
+        ],
+        "target_std": [
+            1507.316162109375,
+            494.167724609375
+        ],
+        "target_max": [
+            11266.8125,
+            4478.0380859375
+        ],
+        "others_mean": [
+            4807.76708984375,
+            1620.0484619140625
+        ],
+        "others_std": [
+            1500.50830078125,
+            491.95416259765625
+        ],
+        "others_min": [
+            2815.535888671875,
+            983.4690551757812
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 11,
+        "target_mean": [
+            4965.0849609375,
+            1622.52734375
+        ],
+        "target_std": [
+            1458.7696533203125,
+            477.7451477050781
+        ],
+        "target_max": [
+            12858.52734375,
+            4438.29541015625
+        ],
+        "others_mean": [
+            4965.10791015625,
+            1622.47607421875
+        ],
+        "others_std": [
+            1452.3492431640625,
+            475.6788635253906
+        ],
+        "others_min": [
+            3249.17041015625,
+            827.5602416992188
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 12,
+        "target_mean": [
+            4855.4423828125,
+            1643.798583984375
+        ],
+        "target_std": [
+            1687.6041259765625,
+            501.4992980957031
+        ],
+        "target_max": [
+            12195.244140625,
+            4368.4951171875
+        ],
+        "others_mean": [
+            4855.3798828125,
+            1643.77392578125
+        ],
+        "others_std": [
+            1680.2579345703125,
+            499.3290710449219
+        ],
+        "others_min": [
+            3058.4208984375,
+            1041.155029296875
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 13,
+        "target_mean": [
+            4854.626953125,
+            1606.7547607421875
+        ],
+        "target_std": [
+            1513.641845703125,
+            631.4542236328125
+        ],
+        "target_max": [
+            11939.71484375,
+            4723.955078125
+        ],
+        "others_mean": [
+            4854.68505859375,
+            1606.6865234375
+        ],
+        "others_std": [
+            1507.3353271484375,
+            628.603515625
+        ],
+        "others_min": [
+            2283.28173828125,
+            829.92333984375
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 14,
+        "target_mean": [
+            4861.830078125,
+            1636.1693115234375
+        ],
+        "target_std": [
+            1394.6575927734375,
+            520.32958984375
+        ],
+        "target_max": [
+            12646.3974609375,
+            4135.68359375
+        ],
+        "others_mean": [
+            4861.8251953125,
+            1636.226318359375
+        ],
+        "others_std": [
+            1388.6412353515625,
+            518.038818359375
+        ],
+        "others_min": [
+            2718.136474609375,
+            961.7369995117188
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 15,
+        "target_mean": [
+            4839.03662109375,
+            1620.647216796875
+        ],
+        "target_std": [
+            1567.59326171875,
+            479.77227783203125
+        ],
+        "target_max": [
+            12937.71875,
+            3808.277099609375
+        ],
+        "others_mean": [
+            4838.9775390625,
+            1620.6600341796875
+        ],
+        "others_std": [
+            1560.73046875,
+            477.6729431152344
+        ],
+        "others_min": [
+            3072.53076171875,
+            956.9067993164062
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 16,
+        "target_mean": [
+            4848.13671875,
+            1620.24365234375
+        ],
+        "target_std": [
+            1536.0045166015625,
+            532.8858642578125
+        ],
+        "target_max": [
+            11164.5712890625,
+            3991.142822265625
+        ],
+        "others_mean": [
+            4848.12646484375,
+            1620.21484375
+        ],
+        "others_std": [
+            1529.2314453125,
+            530.565185546875
+        ],
+        "others_min": [
+            2344.207763671875,
+            620.616455078125
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 17,
+        "target_mean": [
+            4832.0263671875,
+            1631.489013671875
+        ],
+        "target_std": [
+            1662.79443359375,
+            517.851318359375
+        ],
+        "target_max": [
+            14755.2939453125,
+            4526.78955078125
+        ],
+        "others_mean": [
+            4832.06494140625,
+            1631.5333251953125
+        ],
+        "others_std": [
+            1655.5006103515625,
+            515.6107177734375
+        ],
+        "others_min": [
+            2768.50048828125,
+            1131.225830078125
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 18,
+        "target_mean": [
+            4812.771484375,
+            1639.6392822265625
+        ],
+        "target_std": [
+            1618.7344970703125,
+            455.4268493652344
+        ],
+        "target_max": [
+            12451.15625,
+            4332.095703125
+        ],
+        "others_mean": [
+            4812.638671875,
+            1639.5860595703125
+        ],
+        "others_std": [
+            1611.5574951171875,
+            453.455810546875
+        ],
+        "others_min": [
+            2314.93603515625,
+            993.9913940429688
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 19,
+        "target_mean": [
+            4819.7861328125,
+            1625.1912841796875
+        ],
+        "target_std": [
+            1677.199462890625,
+            482.2862854003906
+        ],
+        "target_max": [
+            12573.4892578125,
+            4406.14599609375
+        ],
+        "others_mean": [
+            4819.720703125,
+            1625.129150390625
+        ],
+        "others_std": [
+            1669.9315185546875,
+            480.221435546875
+        ],
+        "others_min": [
+            3042.797119140625,
+            1090.7830810546875
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 20,
+        "target_mean": [
+            4976.29443359375,
+            1633.36572265625
+        ],
+        "target_std": [
+            1503.481201171875,
+            387.2740173339844
+        ],
+        "target_max": [
+            13215.94140625,
+            3414.421875
+        ],
+        "others_mean": [
+            4976.3837890625,
+            1633.3740234375
+        ],
+        "others_std": [
+            1496.82763671875,
+            385.5312805175781
+        ],
+        "others_min": [
+            3267.01416015625,
+            1211.933837890625
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 21,
+        "target_mean": [
+            4938.58837890625,
+            1600.5892333984375
+        ],
+        "target_std": [
+            1710.97607421875,
+            560.8982543945312
+        ],
+        "target_max": [
+            15520.2548828125,
+            3880.898193359375
+        ],
+        "others_mean": [
+            4938.69384765625,
+            1600.6025390625
+        ],
+        "others_std": [
+            1703.5321044921875,
+            558.4747924804688
+        ],
+        "others_min": [
+            2749.328369140625,
+            865.8934936523438
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 22,
+        "target_mean": [
+            4820.35498046875,
+            1630.5062255859375
+        ],
+        "target_std": [
+            1563.1953125,
+            503.8890380859375
+        ],
+        "target_max": [
+            11825.2138671875,
+            4065.364990234375
+        ],
+        "others_mean": [
+            4820.39111328125,
+            1630.6099853515625
+        ],
+        "others_std": [
+            1556.3134765625,
+            501.6742858886719
+        ],
+        "others_min": [
+            2292.989990234375,
+            807.7724609375
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 23,
+        "target_mean": [
+            4823.68115234375,
+            1635.4029541015625
+        ],
+        "target_std": [
+            1702.1492919921875,
+            546.8151245117188
+        ],
+        "target_max": [
+            13515.544921875,
+            4367.34716796875
+        ],
+        "others_mean": [
+            4823.4912109375,
+            1635.4310302734375
+        ],
+        "others_std": [
+            1694.8455810546875,
+            544.513916015625
+        ],
+        "others_min": [
+            2908.400146484375,
+            801.16748046875
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 24,
+        "target_mean": [
+            4749.2802734375,
+            1606.5826416015625
+        ],
+        "target_std": [
+            1689.666259765625,
+            475.61187744140625
+        ],
+        "target_max": [
+            13737.05078125,
+            3549.723388671875
+        ],
+        "others_mean": [
+            4749.1845703125,
+            1606.69140625
+        ],
+        "others_std": [
+            1682.37255859375,
+            473.39862060546875
+        ],
+        "others_min": [
+            2906.781005859375,
+            974.919189453125
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 25,
+        "target_mean": [
+            4788.45068359375,
+            1614.6719970703125
+        ],
+        "target_std": [
+            1577.846435546875,
+            522.0101318359375
+        ],
+        "target_max": [
+            13669.591796875,
+            3917.554443359375
+        ],
+        "others_mean": [
+            4788.650390625,
+            1614.6351318359375
+        ],
+        "others_std": [
+            1571.0926513671875,
+            519.7015991210938
+        ],
+        "others_min": [
+            2831.54052734375,
+            819.143798828125
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 26,
+        "target_mean": [
+            4940.97119140625,
+            1635.246337890625
+        ],
+        "target_std": [
+            1188.8154296875,
+            635.151611328125
+        ],
+        "target_max": [
+            11224.162109375,
+            4612.0048828125
+        ],
+        "others_mean": [
+            4940.6171875,
+            1635.32861328125
+        ],
+        "others_std": [
+            1183.5491943359375,
+            632.3111572265625
+        ],
+        "others_min": [
+            3341.737060546875,
+            751.0084838867188
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-3B-Instruct",
+        "L1_model_name": "Llama-3.2-3B-Instruct",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 27,
+        "target_mean": [
+            4854.115234375,
+            1605.3287353515625
+        ],
+        "target_std": [
+            1740.1312255859375,
+            557.3887329101562
+        ],
+        "target_max": [
+            13375.033203125,
+            4166.67041015625
+        ],
+        "others_mean": [
+            4854.00732421875,
+            1605.290771484375
+        ],
+        "others_std": [
+            1732.6636962890625,
+            554.9413452148438
+        ],
+        "others_min": [
+            3023.57666015625,
+            592.011474609375
+        ]
+    }
+]

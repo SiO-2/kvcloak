@@ -41,9 +41,9 @@ cache/
 attack/result/
 defense/result/
 outputs/
-*.pt
-*.json
-*.jsonl
+# NOTE: no global `*.pt` / `*.json` / `*.jsonl` rules here. The sample
+# datasets and the pre-generated configs under attack/config/ and
+# defense/config/ use those extensions and must stay tracked.
 
 # Jupyter
 .ipynb_checkpoints/

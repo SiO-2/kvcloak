@@ -1,0 +1,1026 @@
+[
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 0,
+        "target_mean": [
+            4924.484375,
+            1593.81787109375
+        ],
+        "target_std": [
+            1687.928466796875,
+            589.2483520507812
+        ],
+        "target_max": [
+            13551.3759765625,
+            4315.39794921875
+        ],
+        "others_mean": [
+            4924.27880859375,
+            1593.8228759765625
+        ],
+        "others_std": [
+            1680.6221923828125,
+            586.6869506835938
+        ],
+        "others_min": [
+            2544.13134765625,
+            1007.7647094726562
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 1,
+        "target_mean": [
+            4837.7958984375,
+            1625.741455078125
+        ],
+        "target_std": [
+            1705.83056640625,
+            514.8660278320312
+        ],
+        "target_max": [
+            12047.5478515625,
+            3985.818603515625
+        ],
+        "others_mean": [
+            4837.86767578125,
+            1625.7584228515625
+        ],
+        "others_std": [
+            1698.390380859375,
+            512.6322631835938
+        ],
+        "others_min": [
+            2971.018798828125,
+            1105.1767578125
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 2,
+        "target_mean": [
+            4775.50341796875,
+            1641.720458984375
+        ],
+        "target_std": [
+            1566.7781982421875,
+            546.7794799804688
+        ],
+        "target_max": [
+            11239.3046875,
+            4808.40185546875
+        ],
+        "others_mean": [
+            4775.4111328125,
+            1641.7474365234375
+        ],
+        "others_std": [
+            1560.075439453125,
+            544.4152221679688
+        ],
+        "others_min": [
+            2172.2216796875,
+            818.8424072265625
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 3,
+        "target_mean": [
+            4875.32470703125,
+            1627.9488525390625
+        ],
+        "target_std": [
+            1501.9595947265625,
+            545.955810546875
+        ],
+        "target_max": [
+            11805.7216796875,
+            3903.747802734375
+        ],
+        "others_mean": [
+            4875.390625,
+            1627.927001953125
+        ],
+        "others_std": [
+            1495.5941162109375,
+            543.5603637695312
+        ],
+        "others_min": [
+            3480.222900390625,
+            817.9588012695312
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 4,
+        "target_mean": [
+            4884.36328125,
+            1618.08203125
+        ],
+        "target_std": [
+            1581.378662109375,
+            530.5843505859375
+        ],
+        "target_max": [
+            11852.796875,
+            4331.529296875
+        ],
+        "others_mean": [
+            4884.25390625,
+            1618.100341796875
+        ],
+        "others_std": [
+            1574.63134765625,
+            528.2930297851562
+        ],
+        "others_min": [
+            2978.458740234375,
+            1090.995361328125
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 5,
+        "target_mean": [
+            4784.74755859375,
+            1647.5350341796875
+        ],
+        "target_std": [
+            1349.8438720703125,
+            473.6993408203125
+        ],
+        "target_max": [
+            10204.0625,
+            5029.9150390625
+        ],
+        "others_mean": [
+            4784.546875,
+            1647.5865478515625
+        ],
+        "others_std": [
+            1343.9720458984375,
+            471.6455078125
+        ],
+        "others_min": [
+            2795.603515625,
+            1065.08642578125
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 6,
+        "target_mean": [
+            4794.6552734375,
+            1597.70361328125
+        ],
+        "target_std": [
+            1760.0545654296875,
+            518.4459228515625
+        ],
+        "target_max": [
+            13047.08984375,
+            3573.337890625
+        ],
+        "others_mean": [
+            4794.57763671875,
+            1597.6549072265625
+        ],
+        "others_std": [
+            1751.9769287109375,
+            516.2073364257812
+        ],
+        "others_min": [
+            2467.169921875,
+            812.7122192382812
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 7,
+        "target_mean": [
+            4866.63232421875,
+            1652.874267578125
+        ],
+        "target_std": [
+            1760.7122802734375,
+            537.2759399414062
+        ],
+        "target_max": [
+            13327.072265625,
+            4018.334228515625
+        ],
+        "others_mean": [
+            4866.36328125,
+            1652.7698974609375
+        ],
+        "others_std": [
+            1753.262939453125,
+            534.9976806640625
+        ],
+        "others_min": [
+            2393.98681640625,
+            978.0660400390625
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 8,
+        "target_mean": [
+            4890.21826171875,
+            1623.624267578125
+        ],
+        "target_std": [
+            1655.5062255859375,
+            523.0814208984375
+        ],
+        "target_max": [
+            14176.5830078125,
+            4713.4794921875
+        ],
+        "others_mean": [
+            4890.07763671875,
+            1623.6251220703125
+        ],
+        "others_std": [
+            1648.466796875,
+            520.8038330078125
+        ],
+        "others_min": [
+            2964.908203125,
+            989.6612548828125
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 9,
+        "target_mean": [
+            4869.4169921875,
+            1644.112548828125
+        ],
+        "target_std": [
+            1212.2947998046875,
+            482.3156433105469
+        ],
+        "target_max": [
+            12448.828125,
+            4110.75634765625
+        ],
+        "others_mean": [
+            4869.49853515625,
+            1644.159912109375
+        ],
+        "others_std": [
+            1206.987060546875,
+            480.26239013671875
+        ],
+        "others_min": [
+            3299.77880859375,
+            929.0390625
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 10,
+        "target_mean": [
+            4844.40966796875,
+            1609.80810546875
+        ],
+        "target_std": [
+            1771.2166748046875,
+            503.7075500488281
+        ],
+        "target_max": [
+            12135.2646484375,
+            4038.128662109375
+        ],
+        "others_mean": [
+            4843.7216796875,
+            1609.853271484375
+        ],
+        "others_std": [
+            1763.5694580078125,
+            501.48577880859375
+        ],
+        "others_min": [
+            2357.791748046875,
+            911.6265869140625
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 11,
+        "target_mean": [
+            4904.4140625,
+            1648.9117431640625
+        ],
+        "target_std": [
+            1606.4805908203125,
+            486.18011474609375
+        ],
+        "target_max": [
+            14665.478515625,
+            4521.375
+        ],
+        "others_mean": [
+            4904.51318359375,
+            1648.9034423828125
+        ],
+        "others_std": [
+            1599.505126953125,
+            484.10186767578125
+        ],
+        "others_min": [
+            3297.19384765625,
+            1083.2191162109375
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 12,
+        "target_mean": [
+            4888.64453125,
+            1652.9208984375
+        ],
+        "target_std": [
+            1385.96630859375,
+            602.672607421875
+        ],
+        "target_max": [
+            12139.2978515625,
+            5673.6025390625
+        ],
+        "others_mean": [
+            4888.68701171875,
+            1652.931884765625
+        ],
+        "others_std": [
+            1379.9283447265625,
+            600.0264282226562
+        ],
+        "others_min": [
+            2918.189208984375,
+            808.859130859375
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 13,
+        "target_mean": [
+            4921.701171875,
+            1606.2498779296875
+        ],
+        "target_std": [
+            1523.36376953125,
+            510.5253601074219
+        ],
+        "target_max": [
+            12327.666015625,
+            4586.41845703125
+        ],
+        "others_mean": [
+            4921.43603515625,
+            1606.22119140625
+        ],
+        "others_std": [
+            1516.83544921875,
+            508.29052734375
+        ],
+        "others_min": [
+            2833.01513671875,
+            785.5272827148438
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 14,
+        "target_mean": [
+            4878.314453125,
+            1596.59130859375
+        ],
+        "target_std": [
+            1508.2603759765625,
+            439.9952392578125
+        ],
+        "target_max": [
+            12614.0732421875,
+            3457.24755859375
+        ],
+        "others_mean": [
+            4877.9951171875,
+            1596.6063232421875
+        ],
+        "others_std": [
+            1501.789306640625,
+            438.05194091796875
+        ],
+        "others_min": [
+            3378.800048828125,
+            796.6055908203125
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 15,
+        "target_mean": [
+            4755.5078125,
+            1634.7205810546875
+        ],
+        "target_std": [
+            1712.355712890625,
+            479.2740173339844
+        ],
+        "target_max": [
+            12953.6181640625,
+            4083.40576171875
+        ],
+        "others_mean": [
+            4755.357421875,
+            1634.6939697265625
+        ],
+        "others_std": [
+            1705.0096435546875,
+            477.17767333984375
+        ],
+        "others_min": [
+            2430.003173828125,
+            864.7562255859375
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 16,
+        "target_mean": [
+            4835.78857421875,
+            1652.146484375
+        ],
+        "target_std": [
+            1474.643798828125,
+            478.1259460449219
+        ],
+        "target_max": [
+            10197.9609375,
+            4016.373291015625
+        ],
+        "others_mean": [
+            4835.6103515625,
+            1652.1514892578125
+        ],
+        "others_std": [
+            1468.25927734375,
+            476.0438232421875
+        ],
+        "others_min": [
+            2348.7802734375,
+            861.530029296875
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 17,
+        "target_mean": [
+            4879.44091796875,
+            1620.5718994140625
+        ],
+        "target_std": [
+            1105.9049072265625,
+            533.5221557617188
+        ],
+        "target_max": [
+            10549.4873046875,
+            4675.7880859375
+        ],
+        "others_mean": [
+            4879.73291015625,
+            1620.6243896484375
+        ],
+        "others_std": [
+            1100.900390625,
+            531.2113647460938
+        ],
+        "others_min": [
+            2852.00439453125,
+            816.8244018554688
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 18,
+        "target_mean": [
+            4792.955078125,
+            1656.2786865234375
+        ],
+        "target_std": [
+            1714.4151611328125,
+            501.8892822265625
+        ],
+        "target_max": [
+            13405.6962890625,
+            4189.19091796875
+        ],
+        "others_mean": [
+            4792.39453125,
+            1656.273193359375
+        ],
+        "others_std": [
+            1706.9541015625,
+            499.6720275878906
+        ],
+        "others_min": [
+            2216.123291015625,
+            1011.3201904296875
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 19,
+        "target_mean": [
+            4819.5361328125,
+            1618.2935791015625
+        ],
+        "target_std": [
+            1788.4000244140625,
+            563.918701171875
+        ],
+        "target_max": [
+            12238.8720703125,
+            4196.09521484375
+        ],
+        "others_mean": [
+            4819.4990234375,
+            1618.3131103515625
+        ],
+        "others_std": [
+            1780.694580078125,
+            561.4645385742188
+        ],
+        "others_min": [
+            2291.728515625,
+            724.488525390625
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 20,
+        "target_mean": [
+            4844.77099609375,
+            1620.43505859375
+        ],
+        "target_std": [
+            1519.06787109375,
+            454.6461486816406
+        ],
+        "target_max": [
+            11465.6025390625,
+            3619.251220703125
+        ],
+        "others_mean": [
+            4844.7080078125,
+            1620.4241943359375
+        ],
+        "others_std": [
+            1512.624267578125,
+            452.675537109375
+        ],
+        "others_min": [
+            3003.252197265625,
+            996.8331298828125
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 21,
+        "target_mean": [
+            4875.64453125,
+            1642.01513671875
+        ],
+        "target_std": [
+            1444.60302734375,
+            541.48046875
+        ],
+        "target_max": [
+            11661.5234375,
+            4166.86083984375
+        ],
+        "others_mean": [
+            4875.46337890625,
+            1641.9979248046875
+        ],
+        "others_std": [
+            1438.331298828125,
+            539.1336059570312
+        ],
+        "others_min": [
+            2929.56591796875,
+            928.9766845703125
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 22,
+        "target_mean": [
+            4841.099609375,
+            1638.42578125
+        ],
+        "target_std": [
+            1483.617431640625,
+            374.4876403808594
+        ],
+        "target_max": [
+            11529.998046875,
+            3599.046875
+        ],
+        "others_mean": [
+            4840.68408203125,
+            1638.47998046875
+        ],
+        "others_std": [
+            1477.1429443359375,
+            372.84588623046875
+        ],
+        "others_min": [
+            2446.828857421875,
+            1256.667724609375
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 23,
+        "target_mean": [
+            4911.0869140625,
+            1611.8106689453125
+        ],
+        "target_std": [
+            1599.9945068359375,
+            488.6479797363281
+        ],
+        "target_max": [
+            12498.0126953125,
+            4345.10693359375
+        ],
+        "others_mean": [
+            4911.32568359375,
+            1611.8668212890625
+        ],
+        "others_std": [
+            1592.9498291015625,
+            486.44512939453125
+        ],
+        "others_min": [
+            2596.365478515625,
+            797.4866333007812
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 24,
+        "target_mean": [
+            4864.5712890625,
+            1611.7086181640625
+        ],
+        "target_std": [
+            1684.6810302734375,
+            527.5452880859375
+        ],
+        "target_max": [
+            13024.64453125,
+            4031.962890625
+        ],
+        "others_mean": [
+            4864.50439453125,
+            1611.76171875
+        ],
+        "others_std": [
+            1677.2203369140625,
+            525.2268676757812
+        ],
+        "others_min": [
+            2595.016845703125,
+            750.86083984375
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 25,
+        "target_mean": [
+            4929.84765625,
+            1632.4169921875
+        ],
+        "target_std": [
+            1674.553466796875,
+            512.9261474609375
+        ],
+        "target_max": [
+            14882.97265625,
+            4204.32373046875
+        ],
+        "others_mean": [
+            4929.689453125,
+            1632.394775390625
+        ],
+        "others_std": [
+            1667.1627197265625,
+            510.8045959472656
+        ],
+        "others_min": [
+            2590.07861328125,
+            1054.7430419921875
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 26,
+        "target_mean": [
+            4885.64892578125,
+            1640.7783203125
+        ],
+        "target_std": [
+            1454.7208251953125,
+            464.9607238769531
+        ],
+        "target_max": [
+            11462.453125,
+            3805.574462890625
+        ],
+        "others_mean": [
+            4885.38427734375,
+            1640.8153076171875
+        ],
+        "others_std": [
+            1448.5184326171875,
+            462.9081115722656
+        ],
+        "others_min": [
+            2327.3955078125,
+            1131.987060546875
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 27,
+        "target_mean": [
+            4850.14208984375,
+            1643.832275390625
+        ],
+        "target_std": [
+            1754.8924560546875,
+            493.9137268066406
+        ],
+        "target_max": [
+            15769.498046875,
+            5272.783203125
+        ],
+        "others_mean": [
+            4850.2900390625,
+            1643.9669189453125
+        ],
+        "others_std": [
+            1747.10107421875,
+            491.6591491699219
+        ],
+        "others_min": [
+            3170.12548828125,
+            1097.7603759765625
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 28,
+        "target_mean": [
+            4949.080078125,
+            1607.906494140625
+        ],
+        "target_std": [
+            1488.804443359375,
+            474.8302307128906
+        ],
+        "target_max": [
+            13071.5693359375,
+            4422.54443359375
+        ],
+        "others_mean": [
+            4949.14501953125,
+            1607.853515625
+        ],
+        "others_std": [
+            1482.4910888671875,
+            472.7662048339844
+        ],
+        "others_min": [
+            3039.889404296875,
+            982.8307495117188
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 29,
+        "target_mean": [
+            4919.67236328125,
+            1636.0093994140625
+        ],
+        "target_std": [
+            1025.817626953125,
+            453.7095642089844
+        ],
+        "target_max": [
+            10726.2109375,
+            4179.15673828125
+        ],
+        "others_mean": [
+            4919.68017578125,
+            1636.0263671875
+        ],
+        "others_std": [
+            1021.3915405273438,
+            451.7631530761719
+        ],
+        "others_min": [
+            3520.323486328125,
+            1039.0655517578125
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 30,
+        "target_mean": [
+            4933.009765625,
+            1610.6824951171875
+        ],
+        "target_std": [
+            1471.6053466796875,
+            508.9078063964844
+        ],
+        "target_max": [
+            13700.8740234375,
+            3561.70849609375
+        ],
+        "others_mean": [
+            4932.89794921875,
+            1610.7236328125
+        ],
+        "others_std": [
+            1465.1673583984375,
+            506.68597412109375
+        ],
+        "others_min": [
+            3016.25634765625,
+            925.6923217773438
+        ]
+    },
+    {
+        "L0_model_name": "Meta-Llama-3.1-8B",
+        "L1_model_name": "DeepSeek-R1-Distill-Llama-8B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 31,
+        "target_mean": [
+            4954.634765625,
+            1616.894775390625
+        ],
+        "target_std": [
+            1403.9403076171875,
+            512.428466796875
+        ],
+        "target_max": [
+            14347.548828125,
+            4091.37158203125
+        ],
+        "others_mean": [
+            4954.2958984375,
+            1616.7703857421875
+        ],
+        "others_std": [
+            1397.851806640625,
+            510.19287109375
+        ],
+        "others_min": [
+            3576.8828125,
+            1016.4819946289062
+        ]
+    }
+]

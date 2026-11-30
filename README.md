@@ -158,6 +158,8 @@ kvcloak/
 
 ## Detailed Usage
 
+> Theta configs are shipped in `defense/config/kvcloak/theta/`, and the KV-Cloak config for Llama-3.2-1B (`b16_S1_M1_t2`) is pre-generated too, so Quick Start needs no extra setup. For other models or other block/S/M/theta ratios, run the "Generate KV-Cloak config" command in Step 2. Step 1 and the theta command are only needed for a model that has no `theta/<model>.json` yet.
+
 ### Step 1: Generate KV-cache for Theta Configuration
 
 KV-Cloak requires a theta configuration generated from a specific long-sequence sample ("The Bitter Lesson"):

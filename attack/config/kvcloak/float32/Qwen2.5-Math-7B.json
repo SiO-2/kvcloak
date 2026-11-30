@@ -1,0 +1,898 @@
+[
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 0,
+        "target_mean": [
+            55065.515625,
+            3372.1494140625
+        ],
+        "target_std": [
+            24438.388671875,
+            1154.013916015625
+        ],
+        "target_max": [
+            132340.21875,
+            8963.705078125
+        ],
+        "others_mean": [
+            55065.37109375,
+            3372.17529296875
+        ],
+        "others_std": [
+            24331.763671875,
+            1149.0401611328125
+        ],
+        "others_min": [
+            22415.02734375,
+            1874.4088134765625
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 1,
+        "target_mean": [
+            55760.4609375,
+            3380.328857421875
+        ],
+        "target_std": [
+            21906.546875,
+            1141.9847412109375
+        ],
+        "target_max": [
+            151456.828125,
+            8318.80078125
+        ],
+        "others_mean": [
+            55760.66796875,
+            3380.305419921875
+        ],
+        "others_std": [
+            21811.19140625,
+            1137.0081787109375
+        ],
+        "others_min": [
+            24005.66796875,
+            2000.2110595703125
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 2,
+        "target_mean": [
+            56045.8828125,
+            3296.449951171875
+        ],
+        "target_std": [
+            21250.947265625,
+            1425.437744140625
+        ],
+        "target_max": [
+            160531.109375,
+            9197.2490234375
+        ],
+        "others_mean": [
+            56045.97265625,
+            3296.388671875
+        ],
+        "others_std": [
+            21158.271484375,
+            1419.343017578125
+        ],
+        "others_min": [
+            27769.40625,
+            1158.390380859375
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 3,
+        "target_mean": [
+            56610.640625,
+            3365.0009765625
+        ],
+        "target_std": [
+            19947.603515625,
+            1197.33349609375
+        ],
+        "target_max": [
+            160917.984375,
+            8482.0341796875
+        ],
+        "others_mean": [
+            56610.578125,
+            3364.985107421875
+        ],
+        "others_std": [
+            19860.724609375,
+            1192.283203125
+        ],
+        "others_min": [
+            17071.8828125,
+            2088.3427734375
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 4,
+        "target_mean": [
+            53989.171875,
+            3278.6845703125
+        ],
+        "target_std": [
+            25811.515625,
+            1463.97607421875
+        ],
+        "target_max": [
+            141367.90625,
+            7617.3310546875
+        ],
+        "others_mean": [
+            53989.15234375,
+            3278.62890625
+        ],
+        "others_std": [
+            25699.138671875,
+            1457.6041259765625
+        ],
+        "others_min": [
+            19847.138671875,
+            286.2011413574219
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 5,
+        "target_mean": [
+            54965.82421875,
+            3435.4619140625
+        ],
+        "target_std": [
+            22996.939453125,
+            1251.619140625
+        ],
+        "target_max": [
+            133674.9375,
+            12164.1875
+        ],
+        "others_mean": [
+            54965.83984375,
+            3435.546142578125
+        ],
+        "others_std": [
+            22896.591796875,
+            1246.257568359375
+        ],
+        "others_min": [
+            11130.642578125,
+            2092.93310546875
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 6,
+        "target_mean": [
+            54854.46875,
+            3424.686279296875
+        ],
+        "target_std": [
+            28067.240234375,
+            1201.4884033203125
+        ],
+        "target_max": [
+            170840.1875,
+            8403.931640625
+        ],
+        "others_mean": [
+            54854.43359375,
+            3424.58154296875
+        ],
+        "others_std": [
+            27944.87890625,
+            1196.2279052734375
+        ],
+        "others_min": [
+            15745.5478515625,
+            1525.6968994140625
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 7,
+        "target_mean": [
+            54982.7421875,
+            3341.46337890625
+        ],
+        "target_std": [
+            21320.41015625,
+            1437.20556640625
+        ],
+        "target_max": [
+            162180.828125,
+            10484.951171875
+        ],
+        "others_mean": [
+            54982.80078125,
+            3341.56396484375
+        ],
+        "others_std": [
+            21227.68359375,
+            1430.9510498046875
+        ],
+        "others_min": [
+            20896.814453125,
+            1388.2984619140625
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 8,
+        "target_mean": [
+            54796.12890625,
+            3372.1552734375
+        ],
+        "target_std": [
+            25374.466796875,
+            1355.8631591796875
+        ],
+        "target_max": [
+            163590.46875,
+            10404.5380859375
+        ],
+        "others_mean": [
+            54796.16015625,
+            3372.2451171875
+        ],
+        "others_std": [
+            25263.822265625,
+            1349.9991455078125
+        ],
+        "others_min": [
+            22035.560546875,
+            1369.9990234375
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 9,
+        "target_mean": [
+            56530.7265625,
+            3434.022216796875
+        ],
+        "target_std": [
+            21686.5546875,
+            1108.421875
+        ],
+        "target_max": [
+            206360.25,
+            8053.5986328125
+        ],
+        "others_mean": [
+            56530.89453125,
+            3434.166748046875
+        ],
+        "others_std": [
+            21592.03125,
+            1103.6298828125
+        ],
+        "others_min": [
+            32138.912109375,
+            2044.8389892578125
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 10,
+        "target_mean": [
+            54791.671875,
+            3279.20458984375
+        ],
+        "target_std": [
+            28472.3671875,
+            1309.844970703125
+        ],
+        "target_max": [
+            181093.078125,
+            8379.361328125
+        ],
+        "others_mean": [
+            54791.55859375,
+            3279.357177734375
+        ],
+        "others_std": [
+            28348.25390625,
+            1304.15625
+        ],
+        "others_min": [
+            23413.599609375,
+            1032.50048828125
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 11,
+        "target_mean": [
+            54210.9609375,
+            3326.813720703125
+        ],
+        "target_std": [
+            26320.361328125,
+            1431.115478515625
+        ],
+        "target_max": [
+            153245.59375,
+            9604.5869140625
+        ],
+        "others_mean": [
+            54210.80859375,
+            3326.874267578125
+        ],
+        "others_std": [
+            26205.78125,
+            1424.8570556640625
+        ],
+        "others_min": [
+            15050.3056640625,
+            1616.9559326171875
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 12,
+        "target_mean": [
+            57319.22265625,
+            3410.427734375
+        ],
+        "target_std": [
+            24756.447265625,
+            1374.21337890625
+        ],
+        "target_max": [
+            191073.140625,
+            10018.115234375
+        ],
+        "others_mean": [
+            57319.3984375,
+            3410.435546875
+        ],
+        "others_std": [
+            24648.6640625,
+            1368.3212890625
+        ],
+        "others_min": [
+            26990.4609375,
+            1104.2130126953125
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 13,
+        "target_mean": [
+            56242.55078125,
+            3379.806396484375
+        ],
+        "target_std": [
+            18722.775390625,
+            1487.1964111328125
+        ],
+        "target_max": [
+            140558.59375,
+            10302.6171875
+        ],
+        "others_mean": [
+            56242.51171875,
+            3379.787841796875
+        ],
+        "others_std": [
+            18641.236328125,
+            1480.5032958984375
+        ],
+        "others_min": [
+            32682.994140625,
+            1535.7310791015625
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 14,
+        "target_mean": [
+            56609.32421875,
+            3341.010498046875
+        ],
+        "target_std": [
+            20095.310546875,
+            1363.841064453125
+        ],
+        "target_max": [
+            169607.859375,
+            8752.6328125
+        ],
+        "others_mean": [
+            56609.4375,
+            3341.125244140625
+        ],
+        "others_std": [
+            20007.822265625,
+            1358.0
+        ],
+        "others_min": [
+            34015.33984375,
+            1439.8580322265625
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 15,
+        "target_mean": [
+            56575.45703125,
+            3292.132568359375
+        ],
+        "target_std": [
+            17809.458984375,
+            1168.0450439453125
+        ],
+        "target_max": [
+            141809.1875,
+            7331.580078125
+        ],
+        "others_mean": [
+            56575.50390625,
+            3292.01123046875
+        ],
+        "others_std": [
+            17731.82421875,
+            1162.8282470703125
+        ],
+        "others_min": [
+            33008.19140625,
+            1794.45703125
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 16,
+        "target_mean": [
+            54754.5625,
+            3211.951416015625
+        ],
+        "target_std": [
+            21562.091796875,
+            1624.630859375
+        ],
+        "target_max": [
+            109263.2109375,
+            8655.080078125
+        ],
+        "others_mean": [
+            54754.6484375,
+            3211.96875
+        ],
+        "others_std": [
+            21468.279296875,
+            1617.3140869140625
+        ],
+        "others_min": [
+            20086.916015625,
+            1038.0499267578125
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 17,
+        "target_mean": [
+            55292.5703125,
+            3342.4345703125
+        ],
+        "target_std": [
+            21186.93359375,
+            1524.9644775390625
+        ],
+        "target_max": [
+            143809.765625,
+            10944.4755859375
+        ],
+        "others_mean": [
+            55292.44921875,
+            3342.77294921875
+        ],
+        "others_std": [
+            21094.72265625,
+            1518.21435546875
+        ],
+        "others_min": [
+            23453.703125,
+            1448.335205078125
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 18,
+        "target_mean": [
+            56302.859375,
+            3411.80322265625
+        ],
+        "target_std": [
+            18776.94921875,
+            1074.415283203125
+        ],
+        "target_max": [
+            147773.75,
+            8403.9677734375
+        ],
+        "others_mean": [
+            56302.9140625,
+            3411.74755859375
+        ],
+        "others_std": [
+            18695.00390625,
+            1069.6181640625
+        ],
+        "others_min": [
+            38971.0703125,
+            1496.5220947265625
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 19,
+        "target_mean": [
+            56269.72265625,
+            3250.8720703125
+        ],
+        "target_std": [
+            18431.763671875,
+            1406.801025390625
+        ],
+        "target_max": [
+            139604.296875,
+            7821.75341796875
+        ],
+        "others_mean": [
+            56269.96875,
+            3250.9033203125
+        ],
+        "others_std": [
+            18351.361328125,
+            1400.60302734375
+        ],
+        "others_min": [
+            31954.5,
+            1249.83984375
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 20,
+        "target_mean": [
+            54118.21484375,
+            3356.886962890625
+        ],
+        "target_std": [
+            27398.875,
+            1426.4697265625
+        ],
+        "target_max": [
+            157850.703125,
+            9939.4326171875
+        ],
+        "others_mean": [
+            54118.2265625,
+            3356.944091796875
+        ],
+        "others_std": [
+            27279.578125,
+            1420.1646728515625
+        ],
+        "others_min": [
+            21905.908203125,
+            1365.6383056640625
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 21,
+        "target_mean": [
+            55593.7109375,
+            3288.607177734375
+        ],
+        "target_std": [
+            17922.134765625,
+            1080.5989990234375
+        ],
+        "target_max": [
+            130699.1640625,
+            8362.4306640625
+        ],
+        "others_mean": [
+            55593.82421875,
+            3288.47216796875
+        ],
+        "others_std": [
+            17844.177734375,
+            1075.8609619140625
+        ],
+        "others_min": [
+            23267.314453125,
+            1629.1939697265625
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 22,
+        "target_mean": [
+            56188.36328125,
+            3374.00927734375
+        ],
+        "target_std": [
+            19245.96484375,
+            1003.7305908203125
+        ],
+        "target_max": [
+            135796.3125,
+            7740.46826171875
+        ],
+        "others_mean": [
+            56188.42578125,
+            3374.201416015625
+        ],
+        "others_std": [
+            19161.900390625,
+            999.2913208007812
+        ],
+        "others_min": [
+            27634.671875,
+            2176.1123046875
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 23,
+        "target_mean": [
+            54619.8828125,
+            3340.080322265625
+        ],
+        "target_std": [
+            25944.513671875,
+            1544.796142578125
+        ],
+        "target_max": [
+            167998.609375,
+            10781.6962890625
+        ],
+        "others_mean": [
+            54619.83984375,
+            3340.695556640625
+        ],
+        "others_std": [
+            25831.556640625,
+            1537.7264404296875
+        ],
+        "others_min": [
+            23239.3515625,
+            1105.3564453125
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 24,
+        "target_mean": [
+            57784.27734375,
+            3343.443115234375
+        ],
+        "target_std": [
+            21641.50390625,
+            1180.3173828125
+        ],
+        "target_max": [
+            170376.8125,
+            8419.68359375
+        ],
+        "others_mean": [
+            57784.12890625,
+            3343.98193359375
+        ],
+        "others_std": [
+            21547.263671875,
+            1174.927001953125
+        ],
+        "others_min": [
+            34063.82421875,
+            1625.321044921875
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 25,
+        "target_mean": [
+            54818.05078125,
+            3321.68359375
+        ],
+        "target_std": [
+            25612.337890625,
+            1469.323486328125
+        ],
+        "target_max": [
+            171511.15625,
+            10340.8564453125
+        ],
+        "others_mean": [
+            54818.03125,
+            3323.009765625
+        ],
+        "others_std": [
+            25500.6171875,
+            1462.5946044921875
+        ],
+        "others_min": [
+            21011.841796875,
+            985.1061401367188
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 26,
+        "target_mean": [
+            54865.0234375,
+            3223.05615234375
+        ],
+        "target_std": [
+            27654.802734375,
+            1445.6822509765625
+        ],
+        "target_max": [
+            185886.484375,
+            7035.76416015625
+        ],
+        "others_mean": [
+            54865.05859375,
+            3223.94140625
+        ],
+        "others_std": [
+            27534.052734375,
+            1438.0888671875
+        ],
+        "others_min": [
+            16607.640625,
+            1915.004150390625
+        ]
+    },
+    {
+        "L0_model_name": "Qwen2.5-Math-7B",
+        "L1_model_name": "Qwen2.5-Math-7B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 27,
+        "target_mean": [
+            55130.9140625,
+            3300.8037109375
+        ],
+        "target_std": [
+            22852.44140625,
+            1176.66748046875
+        ],
+        "target_max": [
+            151318.390625,
+            6418.62646484375
+        ],
+        "others_mean": [
+            55130.828125,
+            3302.101318359375
+        ],
+        "others_std": [
+            22752.814453125,
+            1170.9473876953125
+        ],
+        "others_min": [
+            21896.74609375,
+            1562.9217529296875
+        ]
+    }
+]

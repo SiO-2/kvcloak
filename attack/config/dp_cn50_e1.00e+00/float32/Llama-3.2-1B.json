@@ -1,0 +1,514 @@
+[
+    {
+        "L0_model_name": "Llama-3.2-1B",
+        "L1_model_name": "Llama-3.2-1B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 0,
+        "target_mean": [
+            644806.0,
+            77149.140625
+        ],
+        "target_std": [
+            19630.359375,
+            2302.931884765625
+        ],
+        "target_max": [
+            691547.875,
+            82234.125
+        ],
+        "others_mean": [
+            644806.0625,
+            77149.1328125
+        ],
+        "others_std": [
+            19544.849609375,
+            2292.889892578125
+        ],
+        "others_min": [
+            590750.0625,
+            69159.7421875
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-1B",
+        "L1_model_name": "Llama-3.2-1B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 1,
+        "target_mean": [
+            645363.875,
+            77182.7421875
+        ],
+        "target_std": [
+            21140.08203125,
+            2302.310791015625
+        ],
+        "target_max": [
+            691576.0625,
+            82763.1015625
+        ],
+        "others_mean": [
+            645363.875,
+            77182.734375
+        ],
+        "others_std": [
+            21047.8828125,
+            2292.2802734375
+        ],
+        "others_min": [
+            596069.0625,
+            69941.734375
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-1B",
+        "L1_model_name": "Llama-3.2-1B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 2,
+        "target_mean": [
+            644626.875,
+            77043.0
+        ],
+        "target_std": [
+            19886.71484375,
+            2399.447509765625
+        ],
+        "target_max": [
+            694866.75,
+            82573.1953125
+        ],
+        "others_mean": [
+            644626.8125,
+            77043.0234375
+        ],
+        "others_std": [
+            19800.130859375,
+            2389.021728515625
+        ],
+        "others_min": [
+            592414.0625,
+            70963.8046875
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-1B",
+        "L1_model_name": "Llama-3.2-1B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 3,
+        "target_mean": [
+            640610.6875,
+            76679.046875
+        ],
+        "target_std": [
+            20856.126953125,
+            2212.174072265625
+        ],
+        "target_max": [
+            690230.4375,
+            81557.234375
+        ],
+        "others_mean": [
+            640610.625,
+            76679.015625
+        ],
+        "others_std": [
+            20765.2265625,
+            2202.541259765625
+        ],
+        "others_min": [
+            573796.0625,
+            69634.71875
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-1B",
+        "L1_model_name": "Llama-3.2-1B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 4,
+        "target_mean": [
+            641528.0,
+            77255.0859375
+        ],
+        "target_std": [
+            19129.24609375,
+            2374.046875
+        ],
+        "target_max": [
+            693956.9375,
+            84274.609375
+        ],
+        "others_mean": [
+            641528.0,
+            77255.09375
+        ],
+        "others_std": [
+            19045.939453125,
+            2363.6904296875
+        ],
+        "others_min": [
+            597864.125,
+            72216.25
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-1B",
+        "L1_model_name": "Llama-3.2-1B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 5,
+        "target_mean": [
+            640631.6875,
+            77559.484375
+        ],
+        "target_std": [
+            19840.859375,
+            2194.599853515625
+        ],
+        "target_max": [
+            686057.5625,
+            85800.953125
+        ],
+        "others_mean": [
+            640631.75,
+            77559.4921875
+        ],
+        "others_std": [
+            19754.404296875,
+            2185.041259765625
+        ],
+        "others_min": [
+            589122.25,
+            73281.2890625
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-1B",
+        "L1_model_name": "Llama-3.2-1B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 6,
+        "target_mean": [
+            643788.8125,
+            77206.25
+        ],
+        "target_std": [
+            18769.958984375,
+            2309.0859375
+        ],
+        "target_max": [
+            691511.6875,
+            83489.0859375
+        ],
+        "others_mean": [
+            643788.875,
+            77206.25
+        ],
+        "others_std": [
+            18688.32421875,
+            2298.991455078125
+        ],
+        "others_min": [
+            582818.125,
+            70041.171875
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-1B",
+        "L1_model_name": "Llama-3.2-1B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 7,
+        "target_mean": [
+            639865.6875,
+            77004.1328125
+        ],
+        "target_std": [
+            20508.61328125,
+            2289.978515625
+        ],
+        "target_max": [
+            701461.0,
+            82821.3671875
+        ],
+        "others_mean": [
+            639865.8125,
+            77004.1640625
+        ],
+        "others_std": [
+            20419.212890625,
+            2280.014892578125
+        ],
+        "others_min": [
+            578176.8125,
+            70637.6484375
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-1B",
+        "L1_model_name": "Llama-3.2-1B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 8,
+        "target_mean": [
+            643750.375,
+            77043.09375
+        ],
+        "target_std": [
+            20910.16796875,
+            2315.117919921875
+        ],
+        "target_max": [
+            694385.125,
+            83411.4140625
+        ],
+        "others_mean": [
+            643750.3125,
+            77043.109375
+        ],
+        "others_std": [
+            20819.08203125,
+            2305.044921875
+        ],
+        "others_min": [
+            601064.375,
+            70475.46875
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-1B",
+        "L1_model_name": "Llama-3.2-1B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 9,
+        "target_mean": [
+            640397.4375,
+            77140.6953125
+        ],
+        "target_std": [
+            21224.14453125,
+            2505.446533203125
+        ],
+        "target_max": [
+            692685.5625,
+            83986.03125
+        ],
+        "others_mean": [
+            640397.5,
+            77140.6796875
+        ],
+        "others_std": [
+            21131.587890625,
+            2494.557373046875
+        ],
+        "others_min": [
+            598311.8125,
+            71030.96875
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-1B",
+        "L1_model_name": "Llama-3.2-1B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 10,
+        "target_mean": [
+            640370.1875,
+            77378.65625
+        ],
+        "target_std": [
+            19150.046875,
+            2714.08935546875
+        ],
+        "target_max": [
+            696389.625,
+            84212.40625
+        ],
+        "others_mean": [
+            640370.3125,
+            77378.65625
+        ],
+        "others_std": [
+            19066.68359375,
+            2702.272216796875
+        ],
+        "others_min": [
+            597632.5,
+            70625.8203125
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-1B",
+        "L1_model_name": "Llama-3.2-1B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 11,
+        "target_mean": [
+            643055.75,
+            77047.75
+        ],
+        "target_std": [
+            19997.04296875,
+            2450.802978515625
+        ],
+        "target_max": [
+            692403.125,
+            82289.4765625
+        ],
+        "others_mean": [
+            643055.5,
+            77047.7265625
+        ],
+        "others_std": [
+            19910.029296875,
+            2440.121826171875
+        ],
+        "others_min": [
+            598455.9375,
+            70976.3671875
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-1B",
+        "L1_model_name": "Llama-3.2-1B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 12,
+        "target_mean": [
+            639245.625,
+            77013.4765625
+        ],
+        "target_std": [
+            19587.22265625,
+            2591.41455078125
+        ],
+        "target_max": [
+            684698.0625,
+            84159.6015625
+        ],
+        "others_mean": [
+            639245.6875,
+            77013.46875
+        ],
+        "others_std": [
+            19502.029296875,
+            2580.092529296875
+        ],
+        "others_min": [
+            590236.0,
+            71650.859375
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-1B",
+        "L1_model_name": "Llama-3.2-1B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 13,
+        "target_mean": [
+            639936.6875,
+            77077.078125
+        ],
+        "target_std": [
+            20538.81640625,
+            2466.531494140625
+        ],
+        "target_max": [
+            697298.25,
+            84104.1953125
+        ],
+        "others_mean": [
+            639936.6875,
+            77077.09375
+        ],
+        "others_std": [
+            20449.1640625,
+            2455.76123046875
+        ],
+        "others_min": [
+            595434.9375,
+            70924.875
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-1B",
+        "L1_model_name": "Llama-3.2-1B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 14,
+        "target_mean": [
+            641477.1875,
+            77127.859375
+        ],
+        "target_std": [
+            18898.41015625,
+            2764.086181640625
+        ],
+        "target_max": [
+            691175.4375,
+            82988.875
+        ],
+        "others_mean": [
+            641477.25,
+            77127.9453125
+        ],
+        "others_std": [
+            18816.177734375,
+            2752.033935546875
+        ],
+        "others_min": [
+            585851.4375,
+            71642.2265625
+        ]
+    },
+    {
+        "L0_model_name": "Llama-3.2-1B",
+        "L1_model_name": "Llama-3.2-1B",
+        "input_hash": "301f7f48573352226c8b86de2a7eb654e9fef28b",
+        "seq_len": 115,
+        "target": "past_key_values_dist",
+        "layer_idx": 15,
+        "target_mean": [
+            638869.0625,
+            76882.3828125
+        ],
+        "target_std": [
+            20692.681640625,
+            2074.891357421875
+        ],
+        "target_max": [
+            688205.0,
+            81635.71875
+        ],
+        "others_mean": [
+            638869.1875,
+            76882.4140625
+        ],
+        "others_std": [
+            20602.544921875,
+            2065.853271484375
+        ],
+        "others_min": [
+            591310.375,
+            71605.171875
+        ]
+    }
+]
